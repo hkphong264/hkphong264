@@ -27,7 +27,7 @@ My experiments include OCR and document recognition, traffic and license-plate a
 
 ### Desktop apps and productivity software
 
-I build native macOS utilities as well as cross-platform desktop experiments. **SnowDesk** explores Swift and AppKit through a menu-bar snowfall app; **Auto Clicker Pro** focuses on native macOS interaction; **MuseDesktop** explores an Electron desktop workflow for AI-assisted coding.
+I build native macOS utilities as well as cross-platform desktop experiments. **SnowDesk** explores Swift and AppKit through a menu-bar snowfall app; [**Auto Clicker Pro**](https://github.com/hkphong264/auto-clicker-pro-macos) focuses on native macOS interaction; **MuseDesktop** explores an Electron desktop workflow for AI-assisted coding.
 
 **Tools:** Swift · SwiftUI · AppKit · Electron
 
@@ -37,7 +37,7 @@ I’ve worked on computer and browser automation, command-line and cloud workflo
 
 ### Interactive and creative projects
 
-My workspace also includes interactive learning and game projects, such as a 3D Rubik’s Cube simulator and solver, algorithmic game experiments, and long-form story and screenplay work. These projects let me explore both the technical and creative sides of building things.
+My workspace also includes interactive learning and game projects, including algorithmic game experiments, long-form stories, and screenplay work. These projects let me explore both the technical and creative sides of building things.
 
 ## How I like to work
 
@@ -58,6 +58,6 @@ My workspace also includes interactive learning and game projects, such as a 3D 
 
 Mình là Phong, một lập trình viên độc lập thích biến ý tưởng thành phần mềm có thể sử dụng được. Các dự án của mình trải rộng từ nền tảng web, hệ thống học tập và quản lý đến AI/thị giác máy tính, ứng dụng macOS, công cụ tự động hóa, plugin thiết kế và sản phẩm tương tác.
 
-Mình thích làm trọn một luồng sản phẩm: hiểu nhu cầu, thiết kế cách sử dụng, xây giao diện và backend, tổ chức dữ liệu rồi triển khai và cải thiện. **Kho Tàng Truyện Tranh** là một ví dụ tiêu biểu: nền tảng khám phá truyện, đọc chương, quản lý tủ truyện và hỗ trợ biên tập nội dung. Bên cạnh đó là các project LMS, nhận dạng hình ảnh, công cụ macOS, Rubik 3D và nhiều thử nghiệm kỹ thuật khác.
+Mình thích làm trọn một luồng sản phẩm: hiểu nhu cầu, thiết kế cách sử dụng, xây giao diện và backend, tổ chức dữ liệu rồi triển khai và cải thiện. **Kho Tàng Truyện Tranh** là một ví dụ tiêu biểu: nền tảng khám phá truyện, đọc chương, quản lý tủ truyện và hỗ trợ biên tập nội dung. Bên cạnh đó là các project LMS, nhận dạng hình ảnh, công cụ macOS, dự án tương tác và nhiều thử nghiệm kỹ thuật khác.
 
 Mình quan tâm đến sản phẩm hữu ích, trải nghiệm rõ ràng và hệ thống có thể vận hành ổn định sau khi hoàn thành phần code.
