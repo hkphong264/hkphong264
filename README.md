@@ -2,52 +2,62 @@
 
 <p align="center">
   <strong>Independent Software Developer · Product Builder</strong><br />
-  Building useful software from idea to production.
+  Web products, AI experiments, desktop apps, and tools built from idea to delivery.
 </p>
 
 ## About me
 
-I’m a software developer who enjoys turning practical ideas into products people can use. I work across the full stack: shaping user flows, building interfaces and backend services, modeling data, and deploying and operating applications.
+I’m a developer who likes turning ideas into working software. My projects range from full-stack platforms and learning tools to computer-vision prototypes, native macOS apps, automation utilities, and interactive experiences.
 
-I’m especially interested in products that combine thoughtful user experiences with solid engineering underneath. I like understanding the whole system—from the first screen a user sees to the database, server, and workflows that keep the product running.
+I enjoy working across the whole product: understanding the workflow, shaping the interface, building the backend and data model, then packaging, deploying, and improving the result. I’m comfortable moving between product engineering and technical experiments, and I try to keep each project focused on a real problem or a clear learning goal.
 
-My work spans web platforms, self-hosted services, automation, and native macOS software. I value clear interfaces, dependable systems, and steady improvement based on real use.
+## Project areas
 
-## Featured work
+### Web platforms and product systems
 
-### Kho Tàng Truyện Tranh
-A full-stack reading platform for discovering stories and reading chapters. The project brings together a searchable catalog, chapter reader, personal library, account flows, and separate publishing and administration tools.
+I build content platforms, learning and assessment systems, hosting tools, and management apps. A current example is **Kho Tàng Truyện Tranh**, a reading platform with story discovery, chapter reading, a personal library, account flows, and publishing and administration tools. Other work in this area includes LMS and online exam features, booking flows, and service-management interfaces.
 
-**Built with:** Next.js · React · TypeScript · Prisma · MySQL
+**Tools:** TypeScript · React · Next.js · PHP · Prisma · MySQL
 
-### EnvelopeHost
-A hosting platform focused on the systems behind running online services, including administration and VPS operations.
+### AI, computer vision, and image processing
 
-**Focus:** PHP · MySQL · Linux · service operations
+My experiments include OCR and document recognition, traffic and license-plate analysis, handwriting recognition, motion recognition, image restoration, panorama stitching, and classical machine-learning projects. I use these projects to explore how models and image-processing pipelines can solve specific, measurable tasks.
 
-### SnowDesk
-A native macOS menu-bar app that brings configurable snowfall to the desktop, with a shared simulation core and AppKit rendering.
+**Tools:** Python · OpenCV · OCR · machine learning
 
-**Built with:** Swift · AppKit
+### Desktop apps and productivity software
 
-## What I work on
+I build native macOS utilities as well as cross-platform desktop experiments. **SnowDesk** explores Swift and AppKit through a menu-bar snowfall app; **Auto Clicker Pro** focuses on native macOS interaction; **MuseDesktop** explores an Electron desktop workflow for AI-assisted coding.
 
-- Full-stack web applications and data-backed product features
-- Product flows, content platforms, and administration tools
-- Linux VPS deployment and day-to-day service operations
-- Small native macOS apps and desktop experiences
+**Tools:** Swift · SwiftUI · AppKit · Electron
 
-## Tools I use
+### Automation, developer tools, and design plugins
 
-- **Web:** TypeScript, React, Next.js
-- **Data:** Prisma, MySQL, PHP
-- **Desktop:** Swift, AppKit
+I’ve worked on computer and browser automation, command-line and cloud workflows, data-processing utilities, and Figma plugins for creating editable UI concepts. I’m interested in tools that reduce repetitive work and make complex workflows easier to operate.
+
+### Interactive and creative projects
+
+My workspace also includes interactive learning and game projects, such as a 3D Rubik’s Cube simulator and solver, algorithmic game experiments, and long-form story and screenplay work. These projects let me explore both the technical and creative sides of building things.
+
+## How I like to work
+
+- Start with the user workflow and make the main path easy to understand.
+- Build the parts that make a product usable end to end: interface, logic, data, and deployment.
+- Keep prototypes honest about their scope and limitations.
+- Improve systems through iteration, clear structure, and practical feedback.
+
+## Technologies
+
+- **Web:** TypeScript, React, Next.js, PHP
+- **Backend and data:** Node.js, Prisma, MySQL
+- **AI and vision:** Python, OpenCV, OCR, machine learning
+- **Desktop:** Swift, SwiftUI, AppKit, Electron
 - **Operations:** Linux, VPS hosting, deployment workflows
 
 ## Tiếng Việt
 
-Mình là Phong, một lập trình viên độc lập thích biến ý tưởng thực tế thành sản phẩm có thể sử dụng và vận hành lâu dài. Mình làm việc xuyên suốt từ giao diện, backend và dữ liệu đến triển khai trên máy chủ.
+Mình là Phong, một lập trình viên độc lập thích biến ý tưởng thành phần mềm có thể sử dụng được. Các dự án của mình trải rộng từ nền tảng web, hệ thống học tập và quản lý đến AI/thị giác máy tính, ứng dụng macOS, công cụ tự động hóa, plugin thiết kế và sản phẩm tương tác.
 
-Dự án tiêu biểu hiện tại là **Kho Tàng Truyện Tranh** — nền tảng khám phá truyện, đọc chương, quản lý tủ truyện và hỗ trợ biên tập nội dung. Bên cạnh đó, mình phát triển các công cụ quản lý dịch vụ hosting và ứng dụng macOS bằng Swift.
+Mình thích làm trọn một luồng sản phẩm: hiểu nhu cầu, thiết kế cách sử dụng, xây giao diện và backend, tổ chức dữ liệu rồi triển khai và cải thiện. **Kho Tàng Truyện Tranh** là một ví dụ tiêu biểu: nền tảng khám phá truyện, đọc chương, quản lý tủ truyện và hỗ trợ biên tập nội dung. Bên cạnh đó là các project LMS, nhận dạng hình ảnh, công cụ macOS, Rubik 3D và nhiều thử nghiệm kỹ thuật khác.
 
-Mình quan tâm đến trải nghiệm rõ ràng, hệ thống đáng tin cậy và việc cải thiện sản phẩm qua từng phiên bản.
+Mình quan tâm đến sản phẩm hữu ích, trải nghiệm rõ ràng và hệ thống có thể vận hành ổn định sau khi hoàn thành phần code.
