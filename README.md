@@ -27,7 +27,7 @@ My experiments include OCR and document recognition, traffic and license-plate a
 
 ### Desktop apps and productivity software
 
-I build native macOS utilities as well as cross-platform desktop experiments. **SnowDesk** explores Swift and AppKit through a menu-bar snowfall app; [**Auto Clicker Pro**](https://github.com/hkphong264/auto-clicker-pro-macos) focuses on native macOS interaction; **MuseDesktop** explores an Electron desktop workflow for AI-assisted coding.
+I build native macOS utilities as well as cross-platform desktop experiments. **SnowDesk** explores Swift and AppKit through a menu-bar snowfall app; **Auto Clicker Pro** focuses on native macOS interaction; **MuseDesktop** explores an Electron desktop workflow for AI-assisted coding.
 
 **Tools:** Swift · SwiftUI · AppKit · Electron
 
